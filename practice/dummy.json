@@ -1,0 +1,7 @@
+{'messages': [HumanMessage(content='My name is umat', additional_kwargs={}, response_metadata={}, id='2d99d1f2-f55c-4565-9206-14505ffef40b'), AIMessage(content='मेरा नाम उमत है।', additional_kwargs={'refusal': None
+        }, response_metadata={'token_usage': {'completion_tokens': 12, 'prompt_tokens': 26, 'total_tokens': 38, 'completion_tokens_details': None, 'prompt_tokens_details': None
+            }, 'model_name': 'azure_ai/DeepSeek-V3-0324', 'system_fingerprint': None, 'id': '76ec42fa77b24cfc9b856c573d3bde13', 'service_tier': None, 'finish_reason': 'stop', 'logprobs': None
+        }, id='run--0c5263fd-77df-40dd-965f-106b1f1bd333-0', usage_metadata={'input_tokens': 26, 'output_tokens': 12, 'total_tokens': 38, 'input_token_details': {}, 'output_token_details': {}
+        })
+    ]
+}

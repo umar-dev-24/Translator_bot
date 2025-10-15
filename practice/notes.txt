@@ -1,0 +1,84 @@
+api_key="sk-N209dbkUn55mryNORI87tg"
+
+chat completion does not work under --
+ azure/genailab-maas-text-embedding-3-large
+ azure/genailab-maas-whisper
+{'error': {'message': 'litellm.BadRequestError: AzureException - The chatCompletion operation does not work with the specified model, text-embedding-3-large. Please choose different model and try again. You can learn more about which models can be used with each operation here: https://go.microsoft.com/fwlink/?linkid=2197993.. Received Model Group=azure/genailab-maas-text-embedding-3-large\nAvailable Model Group Fallbacks=None', 'type': None, 'param': None, 'code': '400'}}
+
+
+
+azure_ai/genailab-maas-Phi-3.5-vision-instruct
+{'error': {'message': 'litellm.BadRequestError: Azure_aiException - {"error":{"code":"unknown_model","message":"Unknown model: phi-3.5-vision-instruct","details":"Unknown model: phi-3.5-vision-instruct"}}. Received Model Group=azure_ai/genailab-maas-Phi-3.5-vision-instruct\nAvailable Model Group Fallbacks=None', 'type': None, 'param': None, 'code': '400'}}
+
+
+
+
+1. azure/genailab-maas-gpt-35-turbo
+Type: GPT-3.5 based large language model
+Specialty: Strong general-purpose language generation, chatbots, code generation, Q&A, summarization
+Best for: Cost-effective and fast generation tasks where GPT-4 quality is not required
+
+2. azure/genailab-maas-gpt-4o
+Type: GPT-4 variant (possibly a custom or optimized version)
+Specialty: More advanced reasoning, better context understanding than GPT-3.5, improved creativity and accuracy
+Best for: Complex conversations, creative writing, code, and high-quality content generation
+
+3. azure/genailab-maas-gpt-4o-mini
+Type: A smaller, lighter version of GPT-4o
+Specialty: Faster inference, smaller memory footprint, somewhat reduced accuracy but still strong reasoning
+Best for: Edge cases where resources are limited but GPT-4 quality is desired
+
+4. azure/genailab-maas-text-embedding-3-large
+Type: Text embedding model
+Specialty: Converts text into dense vector representations for semantic search, clustering, or similarity comparison
+Best for: Search engines, recommendation systems, semantic matching
+
+5. azure/genailab-maas-whisper
+Type: Speech-to-text (ASR) model
+Specialty: High-quality automatic transcription, multilingual speech recognition
+Best for: Voice interfaces, transcription services, accessibility solutions
+
+6. azure_ai/genailab-maas-DeepSeek-R1
+Type: Deep learning model for vision + language
+Specialty: Early (R1) version likely focused on image understanding combined with text queries
+Best for: Basic image retrieval or image captioning
+
+7. azure_ai/genailab-maas-DeepSeek-V3-0324
+Type: Advanced version of DeepSeek (v3)
+Specialty: More accurate and sophisticated image + text multimodal search and understanding
+Best for: Visual search, multimedia content retrieval, captioning
+
+8. azure_ai/genailab-maas-Llama-3.2-90B-Vision-Instruct
+Type: LLaMA 3 model, 90 billion parameters, with vision + instruction-following capabilities
+Specialty: Multimodal (vision + language), high-scale reasoning, instruction following
+Best for: Complex visual tasks requiring deep reasoning (e.g., detailed image analysis with text instructions)
+
+9. azure_ai/genailab-maas-Llama-3.3-70B-Instruct
+Type: LLaMA 3 model, 70 billion parameters, instruction-tuned
+Specialty: Strong instruction-following LLM, no vision
+Best for: Advanced NLP tasks, coding, content generation with high instruction compliance
+
+10. azure_ai/genailab-maas-Llama-4-Maverick-17B-128E-Instruct-FP8
+Type: LLaMA 4 variant, 17 billion parameters, instruction-tuned, with FP8 quantization for efficiency
+Specialty: Efficient large model, balanced between power and cost
+Best for: Scenarios needing a smaller but powerful instruction-tuned LLM, faster inference
+
+11. azure_ai/genailab-maas-Phi-3.5-vision-instruct
+Type: Phi model, 3.5-sized with vision and instruction tuning
+Specialty: Multimodal (vision + text), optimized for following complex instructions
+Best for: Applications needing combined visual and language understanding with instructions
+
+12. azure_ai/genailab-maas-Phi-4-reasoning
+Type: Phi model, GPT-4-level reasoning capabilities
+Specialty: Advanced reasoning, probably text-only, for complex problem-solving
+Best for: High-level logical reasoning, complex Q&A, and inference
+
+Summary: Which model for what?
+Use Case	Recommended Models
+General language tasks	gpt-35-turbo, gpt-4o, Llama-3.3-70B-Instruct
+Lightweight/faster LLM	gpt-4o-mini, Llama-4-Maverick-17B
+Embedding / semantic search	text-embedding-3-large
+Speech-to-text	whisper
+Vision + Language (multimodal)	DeepSeek-V3-0324, Llama-3.2-90B-Vision-Instruct, Phi-3.5-vision-instruct
+High-level reasoning	Phi-4-reasoning, gpt-4o
+Efficient instruction-following	Llama-4-Maverick-17B-128E-Instruct-FP8
