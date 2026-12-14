@@ -2,7 +2,7 @@ from langchain_openai import ChatOpenAI
 import httpx
 from pydantic import SecretStr
 
-api_key = SecretStr("sk-N209dbkUn55mryNORI87tg")
+api_key = SecretStr("key")
 llm = ChatOpenAI(
     base_url="https://genailab.tcs.in",
     model="azure/genailab-maas-gpt-4o",
