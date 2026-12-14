@@ -1,12 +1,3 @@
-# from langchain_openai import ChatOpenAI
-# import httpx
-
-# llm = ChatOpenAI(
-# base_url="https://genailab.tcs.in",
-# model = "azure_ai/genailab-maas-DeepSeek-V3-0324",
-# api_key="sk-N209dbkUn55mryNORI87tg",
-# http_client = httpx.Client(verify=False)
-# )
 
 from fastapi.responses import JSONResponse
 import uvicorn
