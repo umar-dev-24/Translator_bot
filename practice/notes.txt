@@ -1,4 +1,3 @@
-api_key="sk-N209dbkUn55mryNORI87tg"
 
 chat completion does not work under --
  azure/genailab-maas-text-embedding-3-large
